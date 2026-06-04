@@ -1,0 +1,15 @@
+{
+  "name": "lead-management-crm",
+  "version": "1.0.0",
+  "description": "Lead Management CRM Monorepo",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "npx -y concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start:server": "npm run start --prefix server",
+    "start:client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client"
+  },
+  "keywords": [],
+  "author": "Jay Singh",
+  "license": "ISC"
+}
